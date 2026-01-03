@@ -1,0 +1,44 @@
+
+{
+  "short_name": "智楚",
+  "name": "智楚date",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5948/5948565.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5948/5948565.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&q=80&w=1000",
+      "type": "image/jpg",
+      "sizes": "1000x2000",
+      "form_factor": "narrow",
+      "label": "智楚主界面"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#F7F9FC",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "portrait",
+  "scope": "./",
+  "theme_color": "#2E5B88",
+  "categories": ["productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "今日行程",
+      "url": "./index.html",
+      "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/5948/5948565.png", "sizes": "192x192" }]
+    }
+  ],
+  "description": "智楚date：基于 AI 与本地隐私数据库的个人智能日程管理软件。数据完全本地化，支持 AI 智能排程。"
+}
